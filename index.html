@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turobov Negbaxt</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- DevIcons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-left">
+        <a href="index.html" class="active">Bosh sahifa</a>
+        <a href="menhaqimda.html">Men haqimda</a>
+        <a href="loyihalarim.html">Loyihalarim</a>
+    </div>
+    <!-- Navbar ikonkalar -->
+    <div class="nav-icons">
+        <i class="devicon-html5-plain colored" title="HTML5"></i>
+        <i class="devicon-css3-plain colored" title="CSS3"></i>
+        <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero box">
+    <div class="sar">
+        <h1 class="title">
+            Salom, men <span>NEGBAXT</span>
+        </h1>
+
+        <p class="pga">
+            Men Samarqand davlat universitetining talabasiman.
+            2026-yildan dasturlash va web-dasturlash sohasida faol ishlayman.
+            Python, JavaScript va C++ o'rganaman.
+        </p>
+
+        <!-- TECH STACK ikonkalar -->
+        <div class="tech-stack">
+            <div class="tech-item" style="--i:0">
+                <i class="devicon-html5-plain colored"></i>
+                <span>HTML5</span>
+            </div>
+            <div class="tech-item" style="--i:1">
+                <i class="devicon-css3-plain colored"></i>
+                <span>CSS3</span>
+            </div>
+            <div class="tech-item" style="--i:2">
+                <i class="devicon-javascript-plain colored"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="tech-item" style="--i:3">
+                <i class="devicon-python-plain colored"></i>
+                <span>Python</span>
+            </div>
+            <div class="tech-item" style="--i:4">
+                <i class="devicon-cplusplus-plain colored"></i>
+                <span>C++</span>
+            </div>
+        </div>
+
+        <div class="btn-group">
+            <a href="https://t.me/Negbaxt" target="_blank" class="btn-gro">Telegram</a>
+            <button class="btn-secondary">Rezyume</button>
+        </div>
+    </div>
+
+    <div class="hero-img">
+        <img src="./rasm.png/image copy.png" alt="Negbaxt rasm">
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="skills-section">
+    <p class="section-label">// texnologiyalar</p>
+    <h2 class="section-title">Men ishlatiydigan <span>vositalar</span></h2>
+
+    <div class="skills-grid">
+        <div class="skill-card" style="--i:0">
+            <i class="devicon-html5-plain colored skill-icon"></i>
+            <h4>HTML5</h4>
+            <p>Semantik belgilash, SEO, kirish imkoniyati</p>
+            <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+        </div>
+        <div class="skill-card" style="--i:1">
+            <i class="devicon-css3-plain colored skill-icon"></i>
+            <h4>CSS3</h4>
+            <p>Flexbox, Grid, animatsiyalar, responsive</p>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+        </div>
+        <div class="skill-card" style="--i:2">
+            <i class="devicon-javascript-plain colored skill-icon"></i>
+            <h4>JavaScript</h4>
+            <p>DOM, Fetch API, ES6+, async/await</p>
+            <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+        </div>
+        <div class="skill-card" style="--i:3">
+            <i class="devicon-python-plain colored skill-icon"></i>
+            <h4>Python</h4>
+            <p>Skriptlar, bot yaratish, ma'lumotlar</p>
+            <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+        </div>
+        <div class="skill-card" style="--i:4">
+            <i class="devicon-cplusplus-plain colored skill-icon"></i>
+            <h4>C++</h4>
+            <p>Algoritmlar, ma'lumotlar strukturasi</p>
+            <div class="skill-bar"><div class="skill-fill" style="--w:50%"></div></div>
+        </div>
+        <div class="skill-card" style="--i:5">
+            <i class="devicon-github-original skill-icon" style="color:#fff"></i>
+            <h4>GitHub</h4>
+            <p>Version control, open source loyihalar</p>
+            <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section class="order-wrapper">
+    <div class="order-info">
+        <h2>Buyurtma berish</h2>
+        <p>
+            Sizga sayt kerakmi yoki loyiha qilmoqchimisiz?
+            Formani to'ldiring, men siz bilan bog'lanaman.
+        </p>
+        <ul>
+            <li>
+                <i class="devicon-html5-plain colored"></i>
+                Sayt yaratish
+            </li>
+            <li>
+                <i class="devicon-css3-plain colored"></i>
+                Dizayn qilish
+            </li>
+            <li>
+                <i class="devicon-javascript-plain colored"></i>
+                Telegram bot
+            </li>
+        </ul>
+    </div>
+
+    <form id="orderForm">
+        <input type="text" id="name" placeholder="Ismingiz" required>
+        <input type="text" id="phone" placeholder="Telefon / Telegram" required>
+        <input type="text" id="service" placeholder="Xizmat turi" required>
+        <textarea id="message" placeholder="Loyiha haqida..." required></textarea>
+        <button type="submit">Yuborish</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-about">
+            <h2 class="footer-title">Turobov Negbaxt</h2>
+            <p class="footer-text">Agar yordam kerak bo'lsa, menga yozing!</p>
+
+            <!-- Footer ikonkalar -->
+            <div class="footer-icons">
+                <i class="devicon-html5-plain colored" title="HTML5"></i>
+                <i class="devicon-css3-plain colored" title="CSS3"></i>
+                <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+                <i class="devicon-python-plain colored" title="Python"></i>
+                <i class="devicon-cplusplus-plain colored" title="C++"></i>
+                <i class="devicon-github-original" title="GitHub" style="color:#fff"></i>
+            </div>
+        </div>
+
+        <div class="footer-contact">
+            <h3>ALOQA</h3>
+            <ul>
+                <li>Telefon: <a href="tel:+998930818321">+998 (93) 082 83 21</a></li>
+                <li>Github: <a href="https://github.com/Negbaxt" target="_blank">github.com/Negbaxt</a></li>
+                <li>Manzil: Samarqand</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>Barcha huquqlar himoyalangan.</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let service = document.getElementById("service").value;
+    let message = document.getElementById("message").value;
+    let botToken = "8751671033:AAHUc1T10uutYi9grFuYIwDMlD9VLdzyERY";
+    let chatId = "5899654745";
+    let text = `🆕 Yangi buyurtma:\n\n👤 Ism: ${name}\n📞 Telefon: ${phone}\n💼 Xizmat: ${service}\n📝 Xabar: ${message}`;
+    fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ chat_id: chatId, text: text })
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (data.ok) { alert("✅ Buyurtma yuborildi!"); document.getElementById("orderForm").reset(); }
+        else { alert("❌ Xatolik: " + data.description); }
+    })
+    .catch(() => alert("❌ Internet xato!"));
+});
+
+// Skill bar animation on scroll
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('animate'); });
+}, { threshold: 0.3 });
+document.querySelectorAll('.skill-card').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
